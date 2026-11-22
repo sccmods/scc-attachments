@@ -1,0 +1,67 @@
+# ConvictionAttachments: the INI's ;@ text in every language the mod manager offers. UTF-8.
+# One group per English text (en=...), then each language. check-ini lists what is missing.
+
+en=REMOVABLE ATTACHMENTS
+fr=ACCESSOIRES AMOVIBLES
+it=ACCESSORI RIMOVIBILI
+de=ABNEHMBARE AUFSÄTZE
+es=ACCESORIOS EXTRAÍBLES
+nb=AVTAKBART TILBEHØR
+nl=VERWIJDERBARE OPZETSTUKKEN
+sv=AVTAGBARA TILLBEHÖR
+da=AFTAGELIGT TILBEHØR
+ru=СЪЁМНЫЕ МОДУЛИ
+uk=ЗНІМНІ МОДУЛІ
+zh=可拆卸配件
+
+en=Take an attachment you bought off at a weapon stash, and put it back on.
+fr=Retirez un accessoire acheté à une cache d'armes, et remettez-le.
+it=Togli a un deposito di armi un accessorio che hai comprato, e rimettilo.
+de=Nimm an einem Waffenlager einen gekauften Aufsatz ab und setze ihn wieder auf.
+es=Quita en un alijo de armas un accesorio que compraste, y vuelve a ponerlo.
+nb=Ta av tilbehør du har kjøpt ved et våpenlager, og sett det på igjen.
+nl=Haal bij een wapenvoorraad een gekocht opzetstuk eraf, en zet het er weer op.
+sv=Ta av ett köpt tillbehör vid ett vapenförråd, och sätt på det igen.
+da=Tag tilbehør, du har købt, af ved et våbenlager, og sæt det på igen.
+ru=Снимайте купленный модуль у тайника с оружием и ставьте его обратно.
+uk=Знімайте куплений модуль біля схованки зі зброєю і ставте його назад.
+zh=在武器箱处拆下已购买的配件，也可装回。
+
+en=Bought attachments can be taken off at a weapon stash.
+fr=Les accessoires achetés peuvent être retirés à une cache d'armes.
+it=Gli accessori comprati si possono togliere a un deposito di armi.
+de=Gekaufte Aufsätze lassen sich an einem Waffenlager abnehmen.
+es=Los accesorios comprados se pueden quitar en un alijo de armas.
+nb=Kjøpt tilbehør kan tas av ved et våpenlager.
+nl=Gekochte opzetstukken kunnen bij een wapenvoorraad worden verwijderd.
+sv=Köpta tillbehör kan tas av vid ett vapenförråd.
+da=Købt tilbehør kan tages af ved et våbenlager.
+ru=Купленные модули можно снять у тайника с оружием.
+uk=Куплені модулі можна зняти біля схованки зі зброєю.
+zh=已购买的配件可在武器箱处拆下。
+
+en=TOGGLE KEY
+fr=TOUCHE RETIRER / REMETTRE
+it=TASTO TOGLI / RIMETTI
+de=TASTE: AB / AUF
+es=TECLA QUITAR / PONER
+nb=AV/PÅ-TAST
+nl=TOETS ERAF / EROP
+sv=TANGENT: AV / PÅ
+da=TAST: AF / PÅ
+ru=КЛАВИША СНЯТЬ / ПОСТАВИТЬ
+uk=КЛАВІША ЗНЯТИ / ПОСТАВИТИ
+zh=拆装键
+
+en=At a stash, takes the selected attachment off or puts it back on.
+fr=À une cache, retire l'accessoire sélectionné ou le remet.
+it=A un deposito, toglie l'accessorio selezionato o lo rimette.
+de=An einem Lager den gewählten Aufsatz abnehmen oder wieder aufsetzen.
+es=En un alijo, quita el accesorio seleccionado o vuelve a ponerlo.
+nb=Ved et lager tar den av det valgte tilbehøret eller setter det på igjen.
+nl=Bij een voorraad haalt hij het gekozen opzetstuk eraf of zet het er weer op.
+sv=Vid ett förråd tar den av det valda tillbehöret eller sätter på det igen.
+da=Ved et lager tager den det valgte tilbehør af eller sætter det på igen.
+ru=У тайника снимает выбранный модуль или ставит его обратно.
+uk=Біля схованки знімає вибраний модуль або ставить його назад.
+zh=在武器箱处拆下或装回所选配件。
