@@ -460,7 +460,7 @@ void __fastcall Hook_Tick(BYTE* eng, void* edx, float dt) {
 bool Install() {
     int build = scc::GameBuild();
     Log("Game build: %s", scc::BuildName(build));
-    if (build != scc::BUILD_UBI2015) {
+    if (!scc::UbiLayout(build)) {
         Log("Only the Ubisoft Connect build is mapped; nothing was changed");
         return false;
     }
